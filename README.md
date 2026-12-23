@@ -11,10 +11,6 @@ The references are organised into six thematic categories, encompassing physical
 
 - Intention recognition and communication
 
-- Implicit interaction and intention recognition
-
-- Explicit interaction and human–machine interfaces
-
 - Synchrony and mutual adaptation
 
 - Interaction measurement and optimisation
