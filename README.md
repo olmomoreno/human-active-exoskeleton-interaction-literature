@@ -20,3 +20,5 @@ The references are organised into six thematic categories, encompassing physical
 Each publication is assigned to a single category according to its predominant research contribution, avoiding duplication across categories. All references are provided in APA format.
 
 This repository aims to provide researchers, engineers, and practitioners with a structured overview of the field, serving as a starting point for further research rather than an exhaustive systematic literature review.
+
+Presented in LinkedIN: https://lnkd.in/p/dgE-hr8Y
