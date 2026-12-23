@@ -5,21 +5,21 @@ This repository provides a curated collection of 37 scientific publications high
 
 The references are organised into six thematic categories, encompassing physical interaction, cognitive interaction, and human factors:
 
-Fundamentals of human–exoskeleton interaction
+- Fundamentals of human–exoskeleton interaction
 
-Cooperative and adaptive control
+- Cooperative and adaptive control
 
-Intention recognition and communication
+- Intention recognition and communication
 
-Implicit interaction and intention recognition
+- Implicit interaction and intention recognition
 
-Explicit interaction and human–machine interfaces
+- Explicit interaction and human–machine interfaces
 
-Synchrony and mutual adaptation
+- Synchrony and mutual adaptation
 
-Interaction measurement and optimisation
+- Interaction measurement and optimisation
 
-User experience, usability, and acceptance
+- User experience, usability, and acceptance
 
 Each publication is assigned to a single category according to its predominant research contribution, avoiding duplication across categories. All references are provided in APA format.
 
