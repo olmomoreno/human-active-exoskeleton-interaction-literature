@@ -1,3 +1,5 @@
+📝 Human-active-exoskeleton-interaction-literature
+
 Babič, J., Laffranchi, M., Tessari, F., Verstraten, T., Novak, D., Šarabon, N., Ugurlu, B., Peternel, L., Torricelli, D., & Veneman, J. F. (2021). Challenges and solutions for application and wider adoption of wearable robots. Wearable Technologies, 2, Article e14. https://doi.org/10.1017/wtc.2021.13
 
 Beiter, B., Srinivasan, D., & Leonessa, A. (2024). Shared autonomy and positive power control for powered exoskeletons. Robotics and Autonomous Systems, 171, Article 104555. https://doi.org/10.1016/j.robot.2023.104555
@@ -71,3 +73,21 @@ Yang, J., He, Y., Shi, P., & Yu, H. (2022). A review on human intent understandi
 Zhang, J., Fiers, P., Witte, K. A., Jackson, R. W., Poggensee, K. L., Atkeson, C. G., & Collins, S. H. (2017). Human-in-the-loop optimization of exoskeleton assistance during walking. Science, 356(6344), 1280–1284. https://doi.org/10.1126/science.aal5054
 
 Zhang, Y.-P., Cao, G.-Z., Li, L.-L., & Diao, D.-F. (2024). Interactive control of lower limb exoskeleton robots: A review. IEEE Sensors Journal, 24(5), 5759–5784. https://doi.org/10.1109/JSEN.2024.3352005
+
+---
+
+📝 Explicit interaction and human–machine interfaces literature
+
+Choi, H., Na, B., Lee, J., & Kong, K. (2018). A user interface system with see-through display for WalkON suit: A powered exoskeleton for complete paraplegics. Applied Sciences, 8(11), Article 2287. https://doi.org/10.3390/app8112287
+
+Maharjan, R., Mendu, S., Mariani, M., Abdullah, S., & Hansen, J. P. (2024). Exploring user engagement with real-time verbal feedback from an exoskeleton-based virtual exercise coach. Digital Health, 10, Article 20552076241302652. https://doi.org/10.1177/20552076241302652
+
+Moreno-Franco, O. A., Ortiz, J., & Caldwell, D. G. (2022). Evaluation of the user command interface, an adaptable setup system for industrial exoskeletons. In 2022 9th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) (pp. 1–7). IEEE. https://doi.org/10.1109/BioRob52689.2022.9925438
+
+Moreno Franco, O. A., Park, D., Di Natali, C., Monica, L., Draicchio, F., Caldwell, D., & Ortiz, J. (2023). Design and evaluation of a wearable adaptable setup system for occupational exoskeletons. In Human interaction & emerging technologies (IHIET 2023): Artificial intelligence & future applications (Vol. 111, pp. 54–61). AHFE Open Access. https://doi.org/10.54941/ahfe1004009
+
+Moreno-Franco, O. A., Parameswari, R., Di Natali, C., Ortiz, J., & Caldwell, D. G. (2024). Task assessment of XoNLI: A natural language interface for occupational exoskeletons. In 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) (pp. 634–640). IEEE. https://doi.org/10.1109/BIOROB60516.2024.10719829
+
+Moreno Franco, O. A., Di Natali, C., Monica, L., Caldwell, D., & Ortiz, J. (2025). Advancing occupational exoskeletons: Usability assessment of a minimalist calibration interface. In Human interaction and emerging technologies (IHIET 2025) (Vol. 197, pp. 433–440). AHFE Open Access. https://doi.org/10.54941/ahfe1006736
+
+Tucker, L. A., Chen, J., Hammel, L., Damiano, D. L., & Bulea, T. C. (2020). An open source graphical user interface for wireless communication and operation of wearable robotic technology. Journal of Rehabilitation and Assistive Technologies Engineering, 7, Article 2055668320964056. https://doi.org/10.1177/2055668320964056
